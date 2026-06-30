@@ -735,7 +735,7 @@ def add_audit_parser(subparsers) -> None:  # pragma: no cover
     parser.add_argument("--mode", choices=["standard", "batch"], default="standard")
     parser.add_argument("--batch-dir", default="outputs/audit/batch")
     parser.add_argument("--batch-poll-interval", type=int, default=30)
-    parser.add_argument("--max-workers", type=int, default=50)
+    parser.add_argument("--max-workers", type=int, default=2)
     parser.add_argument("--max-retries", type=int, default=3)
     parser.add_argument("--min-delay", type=float, default=2.0)
     parser.add_argument("--min-interval", type=float, default=DEFAULT_MIN_INTERVAL)
