@@ -1,6 +1,6 @@
 # 🔬 ReleaseMindRepro
 
-Reproducibility package for the ReleaseMind paper (`Aureuma/ReleaseMindPaper`).
+Reproducibility package for the ReleaseMind paper.
 
 This repo contains the public artifacts and executable pipeline to reproduce the
 paper’s quantitative results on commodity CPU hardware.
